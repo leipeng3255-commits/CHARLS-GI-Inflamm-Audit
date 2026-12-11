@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: Please cite this software when using these analyses.
+title: 'Measurement Validity, Retrospective Baseline Revision Bias, and Aging Outcomes
+  of Inflammatory Digestive Disease: A 12-Year CHARLS Cohort Study with an NHANES
+  Comparison'
+type: software
+authors:
+- given-names: Lei
+  family-names: Peng
+  affiliation: School of Life Sciences and Food Health, Suzhou University, Suzhou,
+    Anhui, China
+- given-names: Xinxin
+  family-names: Liu
+  affiliation: School of Life Sciences and Food Health, Suzhou University, Suzhou,
+    Anhui, China
+- given-names: Wanrong
+  family-names: Li
+  affiliation: School of Life Sciences and Food Health, Suzhou University, Suzhou,
+    Anhui, China
+- given-names: Fang
+  family-names: Zhao
+  affiliation: School of Life Sciences and Food Health, Suzhou University, Suzhou,
+    Anhui, China
+- given-names: Xingtao
+  family-names: Zhang
+  affiliation: School of Life Sciences and Food Health, Suzhou University, Suzhou,
+    Anhui, China
+- given-names: Jun
+  family-names: Chen
+  affiliation: School of Life Sciences and Food Health, Suzhou University, Suzhou,
+    Anhui, China
+- given-names: Zhiguo
+  family-names: Guo
+  affiliation: Suzhou Municipal Hospital of Anhui Province, Suzhou, Anhui, China
+license: MIT

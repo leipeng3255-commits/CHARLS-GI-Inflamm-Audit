@@ -1,0 +1,2 @@
+Copyright 2026 Lei Peng and coauthors. Author-produced aggregate results are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Credit the authors, identify changes, and include the license link. The original survey microdata, questionnaire material, and third-party documentation retain their respective terms.
+https://creativecommons.org/licenses/by/4.0/legalcode.en

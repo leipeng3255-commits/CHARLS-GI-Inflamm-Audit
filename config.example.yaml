@@ -1,0 +1,5 @@
+private_project: ../private/CHARLS_GI_Inflamm_Project
+nhanes_archive: ../private/NHANES
+# Set an absolute interpreter path if using a separate Stata-reading environment.
+raw_python: null
+workers: 4
