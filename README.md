@@ -50,9 +50,13 @@ Stages can also be run individually, in order.
 
 The private output directory contains participant-level intermediates and must remain private. The versions under `extended_data/` are release snapshots. Compare model estimates at the precision reported in the article. Source-code provenance hashes, temporary names, workbook timestamps and renderer-dependent graphics can differ between installations. The public code uses portable input paths and a locally generated pre-upgrade checksum file. It retains the source estimators, seeds, grouping rules and reference categories.
 
+## Data and Code Availability
+
+https://github.com/leipeng3255-commits/CHARLS-GI-Inflamm-Audit [Zenodo DOI pending repository sync/publication]
+
 ## Funding
 
-Natural Science Key Project of the Education Department of Anhui Province (2024AH051807); Doctoral Scientific Research Foundation of Suzhou University (2021BSK021); National College Students' Innovation and Entrepreneurship Training Program (202610379020); Provincial College Students' Innovation and Entrepreneurship Training Program (S202610379082).
+This work was supported by the Natural Science Key Project of the Education Department of Anhui Province (Grant No. 2024AH051807); Doctoral Scientific Research Foundation of Suzhou University (Grant No. 2021BSK021); National College Students' Innovation and Entrepreneurship Training Program (Grant No. 202610379020); Provincial College Students' Innovation and Entrepreneurship Training Program (Grant No. S202610379082); and Anhui Provincial Health Science and Technology Project (Grant No. AHWJ2024Aa20059).
 
 ## Attribution and licensing
 
